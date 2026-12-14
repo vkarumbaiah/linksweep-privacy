@@ -4,4 +4,4 @@ The privacy policy for LinkSweeper, a browser extension that finds duplicate and
 
 Read it at https://vkarumbaiah.github.io/linksweep-privacy/
 
-This repository holds only the policy page. Questions: vikram29+LinkSweep@gmail.com
+This repository holds only the policy page. Questions: vikram29+LinkSweeper@gmail.com
